@@ -1,0 +1,15 @@
+*{
+    border: 5px;
+    padding: auto;
+}
+.heading{
+    color: rgba(137, 43, 226, 0.521);
+    margin: 25px;
+    border: 3px solid black;
+}
+.image{
+    border: 10px solid goldenrod;
+}
+.opener{
+    border: 8px double orangered;
+}
